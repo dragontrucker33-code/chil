@@ -1,0 +1,106 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+/* General Reset and Body Styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Lato", sans-serif;
+  background-color: #f4f4f4;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Title */
+.title {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 2px grey;
+  font-variant-caps: small-caps;
+}
+
+.text--red {
+  color: red;
+  text-shadow: 1px 1px 2px black;
+}
+
+/* Photo Section */
+.photo__frame {
+  text-align: center;
+  margin-top: 28px;
+  margin-bottom: 30px;
+}
+
+.photo {
+  width: 300px;
+  height: 200px;
+  border: 5px solid #fff;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Headings for Sections */
+.h2, .h2-i {
+  font-size: 2rem;
+  text-align: center;
+  margin-top: 18px;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #eee;
+}
+
+.h2 {
+  color: blue;
+}
+
+.h2-i {
+  color: purple;
+}
+
+/* List Styling */
+.sectio, section {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.Ingredients-list {
+  list-style-type: none;
+  display: inline-block;
+  text-align: left;
+  width: 80%;
+  max-width: 600px;
+}
+
+.Ingredients-list li {
+  background-color: #fff;
+  margin-bottom: 8px;
+  padding: 10px 10px 10px 30px; /* Adjusted padding for pseudo-element */
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  position: relative;
+}
+
+/* Numbered list (Instructions) */
+ol.Ingredients-list {
+  counter-reset: item;
+}
+
+ol.Ingredients-list > li::before {
+  content: counter(item);
+  counter-increment: item;
+  position: absolute;
+  left: 10px;
+  font-weight: bold;
+}
+
+/* Bulleted list (Ingredients) */
+ul.Ingredients-list > li::before {
+  content: '•';
+  position: absolute;
+  left: 10px;
+  font-weight: bold;
+}
